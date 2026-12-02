@@ -1,4 +1,6 @@
-# Thick — The Calculator That Thocks
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Thick banner" width="100%">
+</p>
 
 Thick is a satisfying ASMR calculator. It wins as sound and touch in the first two seconds, not as a calculator. Every key press answers with a synthesized click and a distinct haptic, so doing arithmetic feels like pressing a chunky physical device.
 
