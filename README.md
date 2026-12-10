@@ -7,7 +7,7 @@ Thick is a satisfying ASMR calculator. It wins as sound and touch in the first t
 
 ![Thick main screen](screenshot.png)
 
-Status: working prototype. Built November 2026. Native rebuild in TypeScript with React Native (Expo), no WebView, built locally. Phone testing and store release pending. No Play Store claim.
+Status: working prototype. Built November 2026. Native rebuild in TypeScript with React Native (Expo), no WebView, built locally. Phone tested 10 December 2026: works perfectly, no issues found. Store release pending. No Play Store claim.
 
 ## What it does
 
@@ -23,7 +23,7 @@ The interface is modeled on a real chunky device: a cream body, a black pixel di
 
 ## How it is built
 
-Thick is a native app written in TypeScript with React Native (Expo), no WebView. Sounds are synthesized in code, not audio files. State is kept in local device storage. Native rebuild built locally; phone testing and store release pending.
+Thick is a native app written in TypeScript with React Native (Expo), no WebView. Sounds are synthesized in code, not audio files. State is kept in local device storage. Native rebuild built locally and phone tested 10 December 2026 with no issues found; store release pending.
 
 ## Showcase only
 
